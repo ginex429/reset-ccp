@@ -19,5 +19,5 @@ void loop() {
   digitalWrite(LED_PIN, LOW);
 
   // Attesa tra un reset ed un altro
-  delay(43200000); // 12 ore , modifica come vuoi!
+  delay(28800000); // 8 ore , modifica come vuoi!
 }
